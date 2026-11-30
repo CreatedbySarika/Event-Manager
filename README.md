@@ -7,7 +7,7 @@ A Flask + SQLAlchemy starter application for three account types: Audience, Arti
 - Audience: event discovery/filtering, ticket and merchandise cart, demo checkout, order history and purchase-gated reviews.
 - Artist: create events and initial ticket inventory, add more ticket types, add merchandise, post jobs and accept/reject applications.
 - Service provider: professional profile, skills/location, service listings, incoming offers, provider directory and collaboration requests.
-- SQLite database created automatically on first run.
+- MySQL database (configure MySQL Server before starting the application).
 
 ## Run locally
 Python 3.10+ recommended.
@@ -24,7 +24,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 
 # 3. Optional: copy .env.example to .env and set a strong SECRET_KEY
-# The app has a development fallback key; do not use it in production.
+# 
 
 # 4. Start the website
 python app.py
